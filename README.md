@@ -1,8 +1,8 @@
 # Computer Vision
 
-These notebooks are my college lab experiments on classical image processing and computer
-vision, written in Python with OpenCV and scikit-image. The outputs are saved in the notebooks, so they can be read on
-GitHub without running anything.
+These notebooks are my lab experiments on classical image processing and computer vision,
+written in Python with OpenCV and scikit-image. The outputs are saved in the notebooks, so
+they can be read on GitHub without running anything.
 
 ## Experiments
 
